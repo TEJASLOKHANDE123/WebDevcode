@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Image, Hyperlink and Nested Table</title>
+  </head>
+
+  <body>
+    <h1>My Webpage</h1>
+
+    <h2>Image Example</h2>
+    <img src="nature.jpg" alt="Nature Image" width="300" height="200">
+
+    <h2>Hyperlink Example</h2>
+    <p>Visit <a href="https://www.google.com">Google Website</a></p>
+
+    <h2>Nested Table Example</h2>
+    <table border="1">
+      <tr>
+        <th>Name</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td>Sachin</td>
+        <td>
+          <table border="1">
+            <tr>
+              <th>Subject</th>
+              <th>Marks</th>
+            </tr>
+            <tr>
+              <td>Math</td>
+              <td>96</td>
+            </tr>
+            <tr>
+              <td>Physics</td>
+              <td>88</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

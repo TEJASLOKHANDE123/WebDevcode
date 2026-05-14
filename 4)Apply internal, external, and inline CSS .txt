@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 50px;
+        }
+
+        h1 {
+            color: red;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 60%;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background-color: #1e73be;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Information</h1>
+        <h2>Student Table</h2>
+
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>Ram</td>
+                <td>Computer</td>
+                <td>87</td>
+            </tr>
+
+            <tr>
+                <td>Suraj</td>
+                <td>IT</td>
+                <td>95</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+
+</html>

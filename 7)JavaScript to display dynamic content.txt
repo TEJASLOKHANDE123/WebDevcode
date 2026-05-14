@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dynamic Content using DOM</title>
+
+    <script>
+        function displayMessage() {
+
+            var message = document.getElementById("dynamicContent");
+
+            message.innerHTML =
+                "Hello! This content is displayed dynamically using JavaScript and DOM.";
+
+            message.style.color = "blue";
+            message.style.fontSize = "18px";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>JavaScript DOM Example</h2>
+
+    <p id="dynamicContent">
+        Click the button to display dynamic content.
+    </p>
+
+    <button onclick="displayMessage()">Click Me</button>
+
+</body>
+
+</html>

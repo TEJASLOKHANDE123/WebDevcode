@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Date and Time</title>
+</head>
+<body>
+
+<h1>PHP Program to Display Welcome Message and Date & Time</h1>
+
+<?php
+date_default_timezone_set("Asia/Kolkata");
+
+echo "Welcome to PHP Programming!<br><br>";
+
+echo "Current Date and Time: ";
+echo date("d-m-Y H:i:s");
+?>
+
+</body>
+</html>

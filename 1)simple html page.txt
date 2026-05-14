@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Personal Details</title>
+  </head>
+
+  <body>
+    <h1><u>My Personal Details</u></h1>
+
+    <p><b>Name:</b> Sachin Lambe</p>
+    <p><i>College:</i> NMIET</p>
+    <p><strong>Branch:</strong> Computer Engineering</p>
+    <p><em>Year:</em> Second Year</p>
+    <p><mark>Hobbies:</mark> Coding, Reading</p>
+    <p>Email: <u>sachinlambe2233@gmail.com</u></p>
+
+    <p>Formula Example: H<sub>2</sub>O</p>
+    <p>Math Example: 10<sup>2</sup> = 100</p>
+    <p><small>This is a sample HTML practical.</small></p>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Array Example</title>
+</head>
+<body>
+
+<h2>PHP Array Example</h2>
+
+<p>Values stored in the array:</p>
+
+<?php
+$fruits = array("Apple", "Banana", "Mango", "Orange", "Grapes");
+
+foreach ($fruits as $value) {
+    echo $value . "<br>";
+}
+?>
+
+</body>
+</html>
